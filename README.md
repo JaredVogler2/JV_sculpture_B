@@ -1,10 +1,18 @@
-# JV Sculpture B · filament-print prototype
+# JV Sculpture B · hand-cranked shadow sculpture
 
-One opaque printed body casts **JARED**, **VOGLER**, and the **Boeing circle-and-plane emblem** through a single fixed beam. The sculpture has thicker branches and a flat mounting disk. The model envelope is **93.90 × 95.46 × 58.12 mm**, including the **54 mm diameter × 3.2 mm** disk.
+One opaque printed body casts **JARED**, **VOGLER**, and the **Boeing circle-and-plane emblem** as it turns in a single fixed beam. Each half-turn of the crank advances the sculpture to the next shadow. A three-piece base sets the spacing between the LED, lens, sculpture, and screen.
+
+[![Watch the simulated rotation and shadows](media/rotation-and-shadows-preview.png)](media/rotation-and-shadows.mp4?raw=1)
+
+[Watch the 12-second animation](media/rotation-and-shadows.mp4?raw=1) · [Build the crank and locating base](fixture/crank/SETUP.md)
+
+## Print the sculpture
+
+The model envelope is **93.90 × 95.46 × 58.12 mm**, including the **54 mm diameter × 3.2 mm** mounting disk.
 
 [Download the bed-oriented STL](printable/jv_fdm_three_shadows.stl) · [CAD render and three shadow simulations](print-and-shadows.png)
 
-## Slice in PETG or PLA+
+### Slice in PETG or PLA+
 
 Use opaque filament and a **0.4 mm nozzle**. The disk sits on the print bed as exported. Start at **0.16 mm layers**, **three perimeters**, **20% gyroid**, and a **5 mm brim**. Enable **organic supports everywhere**, including on the model. Keep support interface distances and temperatures from the actual filament and printer profile. Inspect bridges, thin tips and support access in the slice preview. Remove supports incrementally without levering against the ribs.
 
@@ -14,9 +22,9 @@ The disk is the permanent part of the sculpture. Mount it by its underside or ou
 
 The exact sculpture STL was sliced for both materials in PrusaSlicer 2.8.1 using the settings above and the Arachne perimeter generator. Each produced 363 model layers with organic supports and no slicer warnings. The generic profiles estimated approximately 63 g for PETG and 62 g for PLA+, including supports. Use your own printer profile to generate the print job.
 
-## Align one lamp and screen
+## Set the three shadow positions
 
-The disk rotates around its vertical centre. When seen from above, turn it **clockwise** from the JARED alignment.
+Look along the spindle toward the base and turn it **clockwise** from the JARED alignment. The three magnetic detents line up the shadows.
 
 | Turntable angle clockwise | Shadow |
 | --- | --- |
@@ -24,11 +32,7 @@ The disk rotates around its vertical centre. When seen from above, turn it **clo
 | 120° | VOGLER |
 | 240° | Boeing emblem |
 
-Use one fixed LED and near-parallel beam at **35.264° above horizontal** with the disk level. Aim along +X at the body-axis datum **32.5 mm above the bottom of the disk**. Place the screen perpendicular to the beam. Set the lower edge of the visible screen **5.303 mm above the beam centre**, measured along the screen itself. The screen area used in simulation is **90 × 46 mm**. This framing keeps the mount and low connections out of the visible shadow. The same relative geometry can use a horizontal beam if the entire spindle is tilted 35.264° toward the screen.
-
-The **hand-cranked fixture** uses a three-piece locating base for the LED, lens, sculpture and screen. Each half-turn of the crank advances the sculpture to the next shadow. [Hand-cranked fixture and locating base](fixture/crank/SETUP.md)
-
-[Direct-turn fixture](fixture/SETUP.md) · [Powered fixture](fixture/powered/SETUP.md)
+The fixture holds the spindle tilted **35.264° toward the screen** so the LED can cast a level beam. The lens sits **150 mm** before the sculpture datum, and the screen sits **90 mm** beyond it. The screen window is **90 × 46 mm**, with its lower edge **5.303 mm above the beam centre**. This framing keeps the mount and low connections out of the visible shadow. [Optical mounts and alignment](fixture/optics/SETUP.md)
 
 [Simulated JARED](proof/jared.png) · [Simulated VOGLER](proof/vogler.png) · [Simulated Boeing emblem](proof/emblem.png)
 

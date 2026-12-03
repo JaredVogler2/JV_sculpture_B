@@ -1,6 +1,6 @@
 # Three-piece crank fixture base
 
-The printed base locates the hand-crank spindle and the stationary LED, Fresnel lens, and screen. It preserves the powered layout's XY hole coordinates. The larger middle tile extends behind the drive to support the crank stand's extra rear rail.
+The printed base locates the hand-crank spindle and the stationary LED, Fresnel lens, and screen on the same mounting plane. The larger middle tile extends behind the drive to support the crank stand's rear rail.
 
 ## Print
 

@@ -21,13 +21,13 @@ Three stationary stands line up on the fixture mounting surface. The Fresnel len
 | 6 | M5 × 25 mm bolts with nuts and washers | Clamp the optical holders to the vertical slots. |
 | 6 | M3 × 40 mm screws with nuts and washers | Fasten the uprights in their foot sockets. |
 | 4 | M3 × 8 mm screws with nuts and 0.5 mm washers | Close the lens retainer. Plain M3 hex nuts fit the frame recesses. |
-| 12 | M4 table fasteners and washers | Foot holes are Ø4.5 mm. Select lengths and inserts suitable for the mounting board. |
+| 12 | M4 base fasteners and washers | Foot holes are Ø4.5 mm. Use the lengths and captive nuts in the [base build guide](../crank/base/BUILD.md). |
 
 Print all parts in their supplied orientation with their broad backs on the build plate. Use a 0.4 mm nozzle, 0.20 mm layers, at least four walls, and 25% infill or more. Clear any elephant foot at the upright slots and test the fit before bolting down the feet. The horizontal M3 holes are short and can be cleaned with a 3.3 mm drill. Use snug hardware pressure that leaves the acrylic flat.
 
 ## Hole coordinates
 
-Use the vertical tabletop projection of the sculpture optical datum as **X0, Y0**. Positive X follows the beam toward the screen. Positive Y follows the marked side of the placement template. Each upright has a 30 × 34 mm foot. Drill both holes at the stated X positions for **each** Y shown.
+The cross on the [middle base tile](../crank/base/BUILD.md) marks the projection of the sculpture optical datum, **X0, Y0**. Positive X follows the beam toward the screen and positive Y points toward the crank. Each upright has a 30 × 34 mm foot that fastens into the two base holes at the stated X positions for **each** Y shown.
 
 | Station | Post axes (X, Y), mm | Foot hole X, mm | Foot hole Y, mm |
 |---|---|---|---|
@@ -35,12 +35,12 @@ Use the vertical tabletop projection of the sculpture optical datum as **X0, Y0*
 | Lens | (−142, ±68) | −152 and −132 | −68 and +68 |
 | Screen | (+95.3, ±57) | +85.3 and +105.3 | −57 and +57 |
 
-The nominal optical locations are **LED aperture X−250 mm**, **lens optical center X−150 mm**, and **matte card face X+90 mm**. The LED setting assumes a measured 100 mm focal length. If the measured value differs substantially, shift both LED feet along X by **100 mm minus the measured focal length**. Use rod nuts for remaining focus adjustment. The feet can be clamped on a test board during setup before drilling.
+The nominal optical locations are **LED aperture X−250 mm**, **lens optical center X−150 mm**, and **matte card face X+90 mm**. Use the threaded rod nuts to set the LED aperture one measured focal length behind the lens. The base places the LED feet for a lens near 100 mm focal length.
 
 ## Assembly and alignment
 
 1. Fit each upright's bottom into a foot pocket. Pass an M3 × 40 bolt sideways through its aligned cross hole and fit the nut. The outer profile stands 132 mm above the bench. Mount the feet parallel to the beam, with the two table fastener holes arranged along X.
-2. Mount the lens and screen carriers on the **upstream** faces of their uprights with one M5 bolt through each support slot. The LED carrier goes on the **downstream** faces of its posts. Slide each until its rail screw centers are at the fixture's measured beam height, then tighten. The crank and powered fixtures use 87.93 mm above their mounting surface. The older low wedge fixture uses about 60.64 mm.
+2. Mount the lens and screen carriers on the **upstream** faces of their uprights with one M5 bolt through each support slot. The LED carrier goes on the **downstream** faces of its posts. Set the rail screw centers at the nominal beam height of **87.93 mm above the top of the base**, then tighten.
 3. Insert the four M3 hex nuts into the lens frame before the frame goes against its uprights. Lay the acrylic sheet in the shallow front register and close the retainer with M3 × 8 screws and 0.5 mm washers under their heads. Check that the screw tips do not protrude on the post side. Add thin paper pads at the corners if the sheet moves. The frame traps the edges without contacting the clear 108 mm square area. Follow the lens manufacturer's groove orientation.
 4. Fit the matte card into the back of the screen frame and tape its four outer edges to the frame. Keep tape out of the viewing window. The lower visible edge is 5.303 mm above the beam center. The lens, optical datum and screen are 150 mm and 90 mm apart, respectively.
 5. Clamp the LED heat sink between the bars on the **external metal** fixture. Two bars run across the upstream sink face, two across the downstream face, at roughly 14 mm above and below the beam. Threads at Y = ±24 mm pass outside the sink. Hold the sink with the metal bars and nuts before attaching the rod ends to the printed carrier. Position the first metal sink surface at least **8 mm** clear of printed plastic. Keep the fins open to air. Keep the printed carrier behind the light source. Mount the LED and aperture shim to the metal assembly, and route the cable along the fixed mount.
