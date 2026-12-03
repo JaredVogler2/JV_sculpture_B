@@ -1,0 +1,38 @@
+{
+  "source_tile": {
+    "assembly_translation_mm": [
+      -255.0,
+      4.5,
+      0.0
+    ],
+    "bounds_mm": [
+      134.0,
+      195.0,
+      8.0
+    ]
+  },
+  "lens_drive_tile": {
+    "assembly_translation_mm": [
+      -85.5,
+      4.5,
+      0.0
+    ],
+    "bounds_mm": [
+      229.0,
+      227.0,
+      8.0
+    ]
+  },
+  "screen_tile": {
+    "assembly_translation_mm": [
+      75.5,
+      4.5,
+      0.0
+    ],
+    "bounds_mm": [
+      105.0,
+      195.0,
+      8.0
+    ]
+  }
+}
