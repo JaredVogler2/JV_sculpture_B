@@ -1,0 +1,28 @@
+{
+  "pitch_mm": 1.25,
+  "body_dimensions_mm": [
+    93.9,
+    95.46,
+    58.12
+  ],
+  "triangles": 40360,
+  "plate_diameter_mm": 54.0,
+  "plate_thickness_mm": 3.2,
+  "axis_datum_z_above_plate_bottom_mm": 32.5,
+  "visible_screen_lower_edge_v_relative_to_beam_mm": 5.303,
+  "light_direction_xyz": [
+    0.816496580927726,
+    0.0,
+    0.5773502691896258
+  ],
+  "screen_up_xyz": [
+    -0.5773502691896258,
+    0.0,
+    0.816496580927726
+  ],
+  "view_angles_counterclockwise_deg": [
+    0,
+    -120,
+    -240
+  ]
+}
