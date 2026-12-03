@@ -1,0 +1,13 @@
+station,x_mm,y_mm,drill_diameter_mm
+led,-296,-38,4.5
+led,-276,-38,4.5
+led,-296,38,4.5
+led,-276,38,4.5
+lens,-152,-68,4.5
+lens,-132,-68,4.5
+lens,-152,68,4.5
+lens,-132,68,4.5
+screen,85.3,-57,4.5
+screen,105.3,-57,4.5
+screen,85.3,57,4.5
+screen,105.3,57,4.5

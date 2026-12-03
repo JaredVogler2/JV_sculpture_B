@@ -24,7 +24,7 @@ The disk rotates around its vertical centre. When seen from above, turn it **clo
 | 120° | VOGLER |
 | 240° | Boeing emblem |
 
-Use one fixed LED and near-parallel beam at **35.264° above horizontal** with the disk level. Aim along +X at the body-axis datum **32.5 mm above the bottom of the disk**. Place the screen perpendicular to the beam. Set the lower edge of the visible screen **5.303 mm above the beam centre**, measured along the screen itself. The screen area used in simulation is **90 × 46 mm**. This framing keeps the mount and low connections out of the visible shadow. The same relative geometry can use a horizontal beam if the entire spindle is tilted 35.264° toward the screen. [Printable manual turntable and optical setup](fixture/SETUP.md)
+Use one fixed LED and near-parallel beam at **35.264° above horizontal** with the disk level. Aim along +X at the body-axis datum **32.5 mm above the bottom of the disk**. Place the screen perpendicular to the beam. Set the lower edge of the visible screen **5.303 mm above the beam centre**, measured along the screen itself. The screen area used in simulation is **90 × 46 mm**. This framing keeps the mount and low connections out of the visible shadow. The same relative geometry can use a horizontal beam if the entire spindle is tilted 35.264° toward the screen. [Manual turntable](fixture/SETUP.md) · [Powered fixture with LED and screen mounts](fixture/powered/SETUP.md)
 
 [Simulated JARED](proof/jared.png) · [Simulated VOGLER](proof/vogler.png) · [Simulated Boeing emblem](proof/emblem.png)
 
